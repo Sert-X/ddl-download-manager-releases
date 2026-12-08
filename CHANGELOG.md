@@ -1,5 +1,33 @@
 # Changelog
 
+## [1.8.3] — 2026-12-08
+
+### 🧩 Videobox Corrector: nuova tab «File con problemi»
+- **Dai file con problemi ai topic**: parte dai file segnalati dal controllo SFTP (senza italiano, lingua non indicata, non riproducibile sul web, avvisi web, troppo corto, 0 byte, illeggibile) e trova i topic dei film che li usano, **per link** (dominio principale e secondari) e/o **per titolo**. Usa solo i file dell'albero SFTP caricato.
+- **Proposta da SC**: per ogni topic il film viene cercato su SC (titolo e anno) e viene proposto il link costruito con il modello delle impostazioni. Se la proposta non va bene, si cerca a mano per titolo o si incolla l'indirizzo del titolo.
+- **Applica in sicurezza**: il post viene riletto prima del salvataggio e vengono sostituiti solo i link con problemi (per i topic trovati per titolo, tutti i link). Titolo proposto da TMDB facoltativo, come in Doppioni. Le sostituzioni avviate mentre altre sono in corso vanno in coda.
+- **Eliminazione facoltativa** dei file dagli SFTP, solo dopo la conferma del forum e mai se il file è usato da altri topic.
+- **Sezioni**: Topic da sistemare, Disponibile su SC, Da cercare su SC, Sostituiti, **Topic OK** (salvati, si possono rimettere in lista), **File non linkati** (eliminabili dagli SFTP), **File senza topic**; riepilogo dei file per sorgente.
+- Locandine TMDB, scelta e caricamento dell'albero SFTP dalla vista, selezione da tastiera (Ctrl/Maiusc + clic, Ctrl+A, Spazio).
+
+### 🎞️ Doppioni film
+- **Disponibile su SC**: titolo esatto, locandina e link proposto con il modello delle impostazioni.
+- **Correggi la proposta**: scegli un altro file dagli SFTP, cerca su SC per titolo o incolla l'indirizzo del titolo su SC.
+- **Elenco sempre allineato al forum**: i topic eliminati escono dalla lista, quelli sistemati fuori dall'app passano tra i Corretti, quelli con i link cambiati vengono rianalizzati. Nuovo pulsante «Aggiorna dal forum».
+- La selezione resta dopo la ricerca su SC; lo Stop ferma anche il caricamento dell'albero.
+
+### ⚡ Caricamento più veloce
+- **Post salvati sul PC**: «Carica Tutti» li mostra subito e li aggiorna dal forum in sottofondo.
+- **Albero SFTP in pochi secondi** anche con migliaia di file, con un solo comando sul server; se il server non lo supporta si torna al metodo classico.
+
+### ⚙️ Impostazioni
+- **Link dei film su SC**: modello del link con {id} (numero del titolo) ed {episodio} (0 per i film), con gli esempi. Va impostato per avere la proposta del link.
+
+### 🔍 Ricerca e interfaccia
+- Cancellando una ricerca si svuotano anche i risultati; pulsante × per svuotare le caselle di ricerca.
+- Ricerca per lettera nelle finestre di scelta delle cartelle.
+- Logo in alto a sinistra più leggibile.
+
 ## [1.8.2] — 2026-12-07
 
 ### 🎨 Nuovo logo
