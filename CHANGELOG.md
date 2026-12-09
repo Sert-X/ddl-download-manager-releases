@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.8.4] — 2026-12-09
+
+### 🔎 Ricerca su CB di nuovo funzionante
+- Le pagine di ricerca ora sono protette da una verifica anti-bot: l'app la supera aprendo un browser vero (Edge, Chrome, Chromium o Brave) **in modo invisibile**, senza finestre né icone nella barra delle applicazioni.
+- Se un browser non c'è o non supera la verifica, l'app **passa da sola al successivo**.
+- La verifica resta valida per un po': le ricerche dopo la prima rispondono in circa un secondo.
+- Se la verifica non passa, la ricerca non resta ferma: risponde «nessun risultato» e riprova dopo qualche minuto.
+
 ## [1.8.3] — 2026-12-08
 
 ### 🧩 Videobox Corrector: nuova tab «File con problemi»
